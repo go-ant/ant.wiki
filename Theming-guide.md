@@ -1,0 +1,1 @@
+**This page will guide you through the process of making your own theme. You have to know your way around (X)HTML, and CSS. **
