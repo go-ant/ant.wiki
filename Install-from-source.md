@@ -20,13 +20,12 @@ gulp production
 go build
 ~~~
 
-Run GoAnt
+Set [Configulaiton](https://github.com/go-ant/ant/wiki/Configuration) and run
 
 ~~~shell
 ./ant
 ~~~
 
-See [Configulaiton](https://github.com/go-ant/ant/wiki/Configuration) to go further
 
 
 
